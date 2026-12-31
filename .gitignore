@@ -1,0 +1,102 @@
+# ClipForge AI - Git Ignore
+
+# Dependencies
+node_modules/
+ui/node_modules/
+python/__pycache__/
+python/.venv/
+python/venv/
+python/env/
+
+# Build outputs
+ui/dist/
+ui/build/
+src-tauri/target/
+src-tauri/target/
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Tauri/Rust
+Cargo.lock
+*.rs.bk
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Data directory (runtime)
+data/
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# FFmpeg
+ffmpeg/
+ffprobe/
+
+# Python packages
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Tauri specific
+src-tauri/gen/
+src-tauri/.cargo/
+src-tauri/.rustup/
+
+# Test artifacts
+test-results/
+coverage/
+*.lcov
+
+# Packaging
+*.msix
+*.appx
+*.dmg
+*.appimage
+*.deb
+*.rpm
+*.exe
+*.msi
+
+# Editor/IDE specific
+*.code-workspace
+.project
+.classpath
+.settings/
